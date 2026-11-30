@@ -16,7 +16,7 @@ function useInView<T extends Element>() {
   return [ref, seen] as const;
 }
 
-function Reveal({ children, delay = 0, className = "" }: { children: ReactNode; delay?: number; className?: string }) {
+export function Reveal({ children, delay = 0, className = "" }: { children: ReactNode; delay?: number; className?: string }) {
   const [ref, seen] = useInView<HTMLDivElement>();
   return (
     <div ref={ref} style={{ transitionDelay: `${delay}ms` }}
@@ -26,7 +26,7 @@ function Reveal({ children, delay = 0, className = "" }: { children: ReactNode; 
   );
 }
 
-function TiltCard({ children }: { children: ReactNode }) {
+export function TiltCard({ children }: { children: ReactNode }) {
   const ref = useRef<HTMLDivElement>(null);
   const move = (e: React.MouseEvent) => {
     const el = ref.current; if (!el) return;
@@ -52,7 +52,7 @@ const ICON_STYLES = [
   "from-primary/80 via-accent/80 to-silver",
 ];
 
-function Icon3D({ icon: I, i }: { icon: typeof Cpu; i: number }) {
+export function Icon3D({ icon: I, i }: { icon: typeof Cpu; i: number }) {
   return (
     <div className="relative size-14 [perspective:400px]">
       <div className={`absolute inset-0 translate-x-1 translate-y-1.5 rounded-2xl bg-linear-to-br ${ICON_STYLES[i] ?? ""} opacity-40 blur-md`} />

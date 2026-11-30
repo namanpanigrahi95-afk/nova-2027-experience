@@ -1,26 +1,11 @@
 import { useState } from "react";
-import { Calendar, MapPin, Clock, Sparkles, Box, Film, Cpu, Mail, Phone, Instagram } from "lucide-react";
+import { Sparkles, Box, Film, Cpu, Mail, Phone, Instagram } from "lucide-react";
 import { Section, GlassCard } from "./Section";
 import { Logo } from "./Navbar";
 
 export { About } from "./About";
 
-export function Details() {
-  const items = [
-    { icon: Calendar, t: "Date", d: "23 January 2027" },
-    { icon: Clock, t: "Time", d: "5 PM onwards" },
-    { icon: MapPin, t: "Venue", d: "Mumbai" },
-  ];
-  return (
-    <Section id="details" eyebrow="02 · Event Details" title="Mark your calendar">
-      <div className="grid gap-6 md:grid-cols-3">
-        {items.map(({ icon: I, t, d }) => (
-          <GlassCard key={t}><I className="size-7 text-accent" /><h3 className="mt-5 font-display text-sm tracking-widest text-silver uppercase">{t}</h3><p className="mt-2 text-xl font-medium">{d}</p></GlassCard>
-        ))}
-      </div>
-    </Section>
-  );
-}
+export { Details } from "./Details";
 
 export function Highlights() {
   const items = [

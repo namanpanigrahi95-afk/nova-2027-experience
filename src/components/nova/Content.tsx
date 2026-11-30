@@ -9,7 +9,7 @@ export function About() {
       <div className="grid gap-10 lg:grid-cols-2">
         <p className="text-lg leading-relaxed text-muted-foreground">NOVA 2027 gathers the world's boldest motion designers, 3D artists and creative technologists for an immersive celebration of what's next. Expect live renders, projection-mapped stages and conversations that reshape the craft.</p>
         <div className="grid grid-cols-3 gap-4">
-          {[["60+", "Speakers"], ["3", "Days"], ["2K", "Creators"]].map(([n, l]) => (
+          {[["60+", "Speakers"], ["1", "Evening"], ["2K", "Creators"]].map(([n, l]) => (
             <GlassCard key={l} className="text-center"><div className="font-display text-3xl font-bold text-gradient-brand">{n}</div><div className="mt-1 text-sm text-muted-foreground">{l}</div></GlassCard>
           ))}
         </div>
@@ -20,9 +20,9 @@ export function About() {
 
 export function Details() {
   const items = [
-    { icon: Calendar, t: "Date", d: "March 18–20, 2027" },
-    { icon: Clock, t: "Time", d: "10:00 AM – 11:00 PM daily" },
-    { icon: MapPin, t: "Venue", d: "Halo Pavilion, Berlin" },
+    { icon: Calendar, t: "Date", d: "23 January 2027" },
+    { icon: Clock, t: "Time", d: "5 PM onwards" },
+    { icon: MapPin, t: "Venue", d: "Mumbai" },
   ];
   return (
     <Section id="details" eyebrow="02 · Event Details" title="Mark your calendar">

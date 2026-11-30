@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- NOVA site is a single page with anchor sections (src/components/nova); nav uses IntersectionObserver for active state — user asked for in-page smooth scroll.

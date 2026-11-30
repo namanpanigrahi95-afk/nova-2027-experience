@@ -1,23 +1,34 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Navbar } from "@/components/nova/Navbar";
+import { Hero } from "@/components/nova/Hero";
+import { About, Details, Highlights, Rsvp, Contact } from "@/components/nova/Content";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title: "NOVA 2027 – Experience the Future of Creativity" },
+      { name: "description", content: "You're invited to NOVA 2027, three days of 3D, motion graphics and real-time creativity." },
+      { property: "og:title", content: "NOVA 2027 – Experience the Future of Creativity" },
+      { property: "og:description", content: "You're invited to NOVA 2027, three days of 3D, motion graphics and real-time creativity." },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
+    <div className="min-h-screen overflow-x-hidden bg-background font-sans text-foreground">
+      <Navbar />
+      <main>
+        <Hero />
+        <About />
+        <Details />
+        <Highlights />
+        <Rsvp />
+        <Contact />
+      </main>
     </div>
   );
 }

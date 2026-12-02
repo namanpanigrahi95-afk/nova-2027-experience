@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Sparkles, Box, Film, Cpu, Mail, Phone, Instagram } from "lucide-react";
+import { Mail, Phone, Instagram } from "lucide-react";
 import { Section, GlassCard } from "./Section";
 import { Logo } from "./Navbar";
 
@@ -7,26 +7,7 @@ export { About } from "./About";
 
 export { Details } from "./Details";
 
-export function Highlights() {
-  const items = [
-    { icon: Box, t: "Live 3D Stage", d: "Watch artists sculpt worlds in real time on a 30m LED wall." },
-    { icon: Film, t: "Motion Showcase", d: "A curated screening of the year's most daring motion work." },
-    { icon: Cpu, t: "AI & Real-Time Labs", d: "Hands-on workshops in generative tools and game engines." },
-    { icon: Sparkles, t: "Afterglow Night", d: "Projection-mapped closing party with audiovisual sets." },
-  ];
-  return (
-    <Section id="highlights" eyebrow="03 · Highlights" title="Moments you won't forget">
-      <div className="grid gap-6 sm:grid-cols-2">
-        {items.map(({ icon: I, t, d }) => (
-          <GlassCard key={t} className="group">
-            <div className="grid size-12 place-items-center rounded-xl bg-gradient-brand shadow-glow transition-transform duration-500 group-hover:rotate-12"><I className="size-6 text-primary-foreground" /></div>
-            <h3 className="mt-5 font-display text-xl font-bold">{t}</h3><p className="mt-2 text-muted-foreground">{d}</p>
-          </GlassCard>
-        ))}
-      </div>
-    </Section>
-  );
-}
+export { Highlights } from "./Highlights";
 
 export function Rsvp() {
   const [sent, setSent] = useState(false);

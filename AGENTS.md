@@ -32,3 +32,4 @@ use the editor.
 - NOVA site is a single page with anchor sections (src/components/nova); nav uses IntersectionObserver for active state — user asked for in-page smooth scroll.
 - Hero 3D scene (R3F) lives in src/components/nova/HeroScene.tsx, lazy-loaded after mount so the Canvas never server-renders.
 - Countdown math lives in src/lib/countdown.ts (pure, tested); event start is fixed in IST so it's correct in any visitor timezone.
+- Highlights section lives in src/components/nova/Highlights.tsx; its photos are bundled imports in src/assets/highlights, pre-resized to 960x720 and lazy-loaded — keeps the page light.

@@ -9,11 +9,13 @@ export { Details } from "./Details";
 
 export { Highlights } from "./Highlights";
 
+export { Poster } from "./Poster";
+
 export function Rsvp() {
   const [sent, setSent] = useState(false);
   const field = "w-full rounded-xl border border-input bg-muted/60 px-4 py-3 outline-hidden transition focus:border-primary focus:shadow-glow";
   return (
-    <Section id="rsvp" eyebrow="04 · RSVP" title="Reserve your place">
+    <Section id="rsvp" eyebrow="05 · RSVP" title="Reserve your place">
       <GlassCard className="mx-auto max-w-2xl hover:translate-y-0">
         {sent ? (
           <p className="py-10 text-center font-display text-xl text-gradient-brand">Thank you — your invitation is confirmed.</p>
@@ -35,7 +37,7 @@ export function Rsvp() {
 export function Contact() {
   return (
     <>
-      <Section id="contact" eyebrow="05 · Contact" title="Get in touch">
+      <Section id="contact" eyebrow="06 · Contact" title="Get in touch">
         <div className="grid gap-6 md:grid-cols-3">
           {[{ icon: Mail, d: "hello@nova2027.events" }, { icon: Phone, d: "+49 30 1234 5678" }, { icon: Instagram, d: "@nova2027" }].map(({ icon: I, d }) => (
             <GlassCard key={d} className="flex items-center gap-4"><I className="size-6 shrink-0 text-accent" /><span className="min-w-0 truncate">{d}</span></GlassCard>

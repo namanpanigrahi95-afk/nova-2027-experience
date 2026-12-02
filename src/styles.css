@@ -116,6 +116,10 @@
 @keyframes float3d { 0%,100% { transform: rotateX(60deg) rotateZ(0deg) translateZ(0); } 50% { transform: rotateX(60deg) rotateZ(180deg) translateZ(30px); } }
 @keyframes spin-slow { to { transform: rotate(360deg); } }
 @keyframes rise { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
+@keyframes sheen { 0% { transform: translateX(-150%) skewX(-18deg); } 55%, 100% { transform: translateX(450%) skewX(-18deg); } }
+@keyframes drift { 0%, 100% { translate: 0 0; opacity: 0.25; } 50% { translate: var(--dx, 0) var(--dy, -16px); opacity: 0.9; } }
+@utility animate-sheen { animation: sheen 7s ease-in-out infinite; }
+@utility animate-drift { animation: drift 8s ease-in-out infinite; }
 @utility animate-float3d { animation: float3d 14s ease-in-out infinite; }
 @utility animate-spin-slow { animation: spin-slow 22s linear infinite; }
 @utility animate-rise { animation: rise 0.9s cubic-bezier(.2,.7,.2,1) both; }

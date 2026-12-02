@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { Navbar } from "@/components/nova/Navbar";
 import { Hero } from "@/components/nova/Hero";
-import { About, Details, Highlights, Rsvp, Contact } from "@/components/nova/Content";
+import { About, Details, Highlights, Poster, Rsvp, Contact } from "@/components/nova/Content";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -26,6 +26,7 @@ function Index() {
         <About />
         <Details />
         <Highlights />
+        <Poster />
         <Rsvp />
         <Contact />
       </main>

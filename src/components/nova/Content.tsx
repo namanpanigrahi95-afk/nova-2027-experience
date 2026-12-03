@@ -1,4 +1,3 @@
-import { useState } from "react";
 import { Mail, Phone, Instagram } from "lucide-react";
 import { Section, GlassCard } from "./Section";
 import { Logo } from "./Navbar";
@@ -11,28 +10,7 @@ export { Highlights } from "./Highlights";
 
 export { Poster } from "./Poster";
 
-export function Rsvp() {
-  const [sent, setSent] = useState(false);
-  const field = "w-full rounded-xl border border-input bg-muted/60 px-4 py-3 outline-hidden transition focus:border-primary focus:shadow-glow";
-  return (
-    <Section id="rsvp" eyebrow="05 · RSVP" title="Reserve your place">
-      <GlassCard className="mx-auto max-w-2xl hover:translate-y-0">
-        {sent ? (
-          <p className="py-10 text-center font-display text-xl text-gradient-brand">Thank you — your invitation is confirmed.</p>
-        ) : (
-          <form className="grid gap-4 sm:grid-cols-2" onSubmit={(e) => { e.preventDefault(); setSent(true); }}>
-            <label className="grid gap-2 text-sm">Full name<input required className={field} /></label>
-            <label className="grid gap-2 text-sm">Email<input required type="email" className={field} /></label>
-            <label className="grid gap-2 text-sm sm:col-span-2">Pass type
-              <select className={field}><option>General Pass</option><option>Creator Pass</option><option>VIP Experience</option></select>
-            </label>
-            <button className="mt-2 rounded-full bg-gradient-brand py-3.5 font-semibold text-primary-foreground shadow-glow transition hover:brightness-110 sm:col-span-2">Confirm RSVP</button>
-          </form>
-        )}
-      </GlassCard>
-    </Section>
-  );
-}
+export { Rsvp } from "./Rsvp";
 
 export function Contact() {
   return (

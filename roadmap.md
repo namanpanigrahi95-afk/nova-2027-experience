@@ -1,0 +1,4 @@
+- [x] Replace invented contact details with clearly labelled placeholders and location.
+- [x] Add validated, non-sending enquiry and email enquiry previews.
+- [x] Add footer navigation, Back to Top, social placeholders and animated logo treatment.
+- [ ] Verify enquiry flow and navigation on desktop and mobile.

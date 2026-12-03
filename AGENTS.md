@@ -34,3 +34,4 @@ use the editor.
 - Countdown math lives in src/lib/countdown.ts (pure, tested); event start is fixed in IST so it's correct in any visitor timezone.
 - Highlights section lives in src/components/nova/Highlights.tsx; its photos are bundled imports in src/assets/highlights, pre-resized to 960x720 and lazy-loaded — keeps the page light.
 - Poster section (src/components/nova/Poster.tsx) shows a 1080x1920 canvas drawn by src/lib/poster.ts; the PNG download exports that same canvas, so change poster text/layout only in poster.ts.
+- Contact and footer live in a dedicated Contact module; enquiry previews stay in React state without network or storage writes so the demonstration cannot send personal details.

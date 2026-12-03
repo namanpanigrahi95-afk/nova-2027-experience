@@ -97,6 +97,8 @@
   --gradient-brand: linear-gradient(120deg, var(--primary), var(--accent));
   --gradient-silver: linear-gradient(180deg, oklch(0.98 0 0), oklch(0.7 0.02 270));
   --shadow-glow: 0 0 40px -8px color-mix(in oklab, var(--primary) 70%, transparent);
+  --gradient-footer: linear-gradient(155deg, color-mix(in oklab, var(--primary) 10%, var(--background)), var(--background) 65%, color-mix(in oklab, var(--accent) 5%, var(--background)));
+  --shadow-logo: 1px 1px 0 var(--secondary-foreground), 2px 2px 0 var(--secondary-foreground), 3px 3px 0 var(--secondary-foreground), 0 0 20px color-mix(in oklab, var(--accent) 25%, transparent);
   --font-display: "Orbitron", sans-serif;
   --font-body: "Inter", sans-serif;
 }
@@ -125,7 +127,26 @@
 @utility animate-rise { animation: rise 0.9s cubic-bezier(.2,.7,.2,1) both; }
 
 html { scroll-behavior: smooth; }
+.nova-footer { background: var(--gradient-footer); }
+.nova-footer-logo { transform: perspective(400px) rotateY(-15deg) rotateX(8deg); text-shadow: var(--shadow-logo); box-shadow: var(--shadow-glow); transition: transform 600ms; }
+.nova-footer a:hover .nova-footer-logo { transform: perspective(400px) rotateY(0deg) rotateX(0deg); }
+.footer-particle:nth-child(1) { left: 6%; top: 18%; }
+.footer-particle:nth-child(2) { left: 15%; top: 68%; }
+.footer-particle:nth-child(3) { left: 27%; top: 35%; }
+.footer-particle:nth-child(4) { left: 38%; top: 85%; }
+.footer-particle:nth-child(5) { left: 47%; top: 12%; }
+.footer-particle:nth-child(6) { left: 54%; top: 62%; }
+.footer-particle:nth-child(7) { left: 63%; top: 40%; }
+.footer-particle:nth-child(8) { left: 71%; top: 80%; }
+.footer-particle:nth-child(9) { left: 80%; top: 24%; }
+.footer-particle:nth-child(10) { left: 89%; top: 60%; }
+.footer-particle:nth-child(11) { left: 95%; top: 38%; }
+.footer-particle:nth-child(12) { left: 33%; top: 9%; }
+.footer-particle-1 { animation-delay: -2s; }
+.footer-particle-2 { animation-delay: -4s; }
+.footer-particle-3 { animation-delay: -6s; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } *, *::before, *::after { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .nova-footer *, #contact * { transition: none !important; } }
 
 @layer base {
   * {
